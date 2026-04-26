@@ -1,0 +1,32 @@
+[
+    {
+        "id": "20545019-d211-4c45-a03f-8d041b3e458a",
+        "name": "Rose",
+        "sum": "900"
+    },
+    {
+        "id": "e89799cd-9148-4d78-badf-0c781ed21e97",
+        "name": "Tulip",
+        "sum": "300"
+    },
+    {
+        "id": "e561769e-a99a-43ae-ac3f-98d8b111ed4d",
+        "name": "Violet",
+        "sum": "470"
+    },
+    {
+        "id": "f8ccac44-46f8-482a-9cca-e9059e7988c9",
+        "name": "Snowdrop",
+        "sum": "250"
+    },
+    {
+        "id": "d87db266-101d-45dc-a7cf-0097e9c5c40a",
+        "name": "Poppy",
+        "sum": "700"
+    },
+    {
+        "id": "255cdc92-90f0-48ed-a0e0-0b00bad7b28e",
+        "name": "Peony",
+        "sum": "556"
+    }
+]

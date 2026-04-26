@@ -1,0 +1,17 @@
+[
+    {
+        "id": "4d205e8f-f5ac-4085-93e5-a45b60dad14a",
+        "name": "Mers",
+        "sum": "800"
+    },
+    {
+        "id": "1b204a46-8e37-48ea-a473-7a4d9097dc55",
+        "name": "Porsche",
+        "sum": "1500"
+    },
+    {
+        "id": "d7a3a2cd-ea4a-456b-802a-978bcc318320",
+        "name": "Ferrari",
+        "sum": "1750"
+    }
+]

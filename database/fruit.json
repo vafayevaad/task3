@@ -1,0 +1,22 @@
+[
+    {
+        "id": "dcafdf00-7a71-4d07-9a35-70379e6fdcf6",
+        "name": "Strawberry",
+        "sum": "50"
+    },
+    {
+        "id": "0b5aeabd-3fad-4ebd-b506-bb225d7f9510",
+        "name": "Banana",
+        "sum": "40"
+    },
+    {
+        "id": "960e885c-d6f9-46ba-82ee-626a795f3ee5",
+        "name": "Rose",
+        "sum": "900"
+    },
+    {
+        "id": "9aac8d4c-7336-4a9d-8d82-ecaf095739da",
+        "name": "kivi",
+        "sum": "58"
+    }
+]

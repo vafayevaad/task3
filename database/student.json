@@ -1,0 +1,16 @@
+[
+    {
+        "id": "f3a4a525-51a9-4516-9b2b-d981f8387bb2",
+        "name": "Madina",
+        "surname": "Abdullayeva",
+        "age": 17,
+        "profession": "SMM"
+    },
+    {
+        "id": "4892b2f3-6a14-42e9-93ca-8e265c0652ee",
+        "name": "Yunus",
+        "surname": "Shavkatov",
+        "age": 20,
+        "profession": "Architect"
+    }
+]
